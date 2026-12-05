@@ -22470,7 +22470,7 @@
 		)
 		(uuid "1cfcd7e9-3675-48fa-8088-f36ea166e8bd")
 	)
-	(label "+6V"
+	(label "+7.4V"
 		(at 467.36 158.75 180)
 		(effects
 			(font
@@ -22750,7 +22750,7 @@
 		)
 		(uuid "3176ae4a-2fbc-4715-b334-c9d02623a689")
 	)
-	(label "+6V"
+	(label "+7.4V"
 		(at 163.83 97.79 180)
 		(effects
 			(font
@@ -23020,7 +23020,7 @@
 		)
 		(uuid "45686b0a-d75c-4509-8b65-32daf60d0308")
 	)
-	(label "+6V"
+	(label "+7.4V"
 		(at 467.36 201.93 180)
 		(effects
 			(font
@@ -24240,7 +24240,7 @@
 		)
 		(uuid "b9717f2d-5a3b-48aa-af5e-d175d0e06bec")
 	)
-	(label "+6V"
+	(label "+7.4V"
 		(at 467.36 143.51 180)
 		(effects
 			(font
@@ -24410,7 +24410,7 @@
 		)
 		(uuid "ca5109f4-dacc-4129-abe5-74d2b2475a8e")
 	)
-	(label "+6V"
+	(label "+7.4V"
 		(at 198.12 224.79 0)
 		(effects
 			(font
@@ -24630,7 +24630,7 @@
 		)
 		(uuid "d77c11db-9c95-4830-a278-1687b8af1b20")
 	)
-	(label "+6V"
+	(label "+7.4V"
 		(at 467.36 172.72 180)
 		(effects
 			(font
@@ -25000,7 +25000,7 @@
 		)
 		(uuid "f72a8df5-7e89-4c5f-af36-e95484d1301d")
 	)
-	(label "+6V"
+	(label "+7.4V"
 		(at 467.36 186.69 180)
 		(effects
 			(font
@@ -35120,7 +35120,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "2.74k"
+		(property "Value" "2.18k"
 			(at 138.43 257.175 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35555,7 +35555,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ7.0A-T7"
+		(property "Value" "SMBJ8.0A-T7"
 			(at 474.726 179.578 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36138,7 +36138,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ7.0A-T7"
+		(property "Value" "SMBJ8.0A-T7"
 			(at 475.996 136.398 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45333,7 +45333,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ7.0A-T7"
+		(property "Value" "SMBJ8.0A-T7"
 			(at 475.996 151.638 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48789,7 +48789,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ7.0A-T7"
+		(property "Value" "SMBJ8.0A-T7"
 			(at 475.996 194.818 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49989,7 +49989,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ7.0A-T7"
+		(property "Value" "SMBJ8.0A-T7"
 			(at 475.996 165.608 90)
 			(show_name no)
 			(do_not_autoplace no)
